@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">देव स्टूडियो स्टोर</string>
+    <string name="splash_tagline">ऐप खोजें। सीधे डाउनलोड करें।</string>
+    <string name="home">होम</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="about">जानकारी</string>
+    <string name="search">ऐप खोजें</string>
+    <string name="all">सभी</string>
+    <string name="tools">टूल्स</string>
+    <string name="games">गेम्स</string>
+    <string name="productivity">उत्पादकता</string>
+    <string name="add_app">GitHub रिलीज़ जोड़ें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="add">जोड़ें</string>
+    <string name="refresh">रीफ़्रेश</string>
+    <string name="language">भाषा</string>
+    <string name="theme">ग्लास तीव्रता</string>
+    <string name="downloads">डाउनलोड</string>
+    <string name="views">व्यूज़</string>
+    <string name="rating">रेटिंग</string>
+    <string name="download">APK डाउनलोड</string>
+    <string name="install">इंस्टॉल</string>
+    <string name="reviews">समीक्षाएँ</string>
+    <string name="submit_review">समीक्षा भेजें</string>
+    <string name="author">आपका नाम</string>
+    <string name="comment">आपकी समीक्षा</string>
+    <string name="version">वर्ज़न</string>
+    <string name="source">स्रोत</string>
+    <string name="clear_cache">कैश साफ़ करें</string>
+    <string name="download_path">डाउनलोड स्थान</string>
+    <string name="permission">अनजान ऐप इंस्टॉल अनुमति</string>
+    <string name="allow_install">अनुमति सेटिंग खोलें</string>
+    <string name="website">वेबसाइट</string>
+    <string name="youtube">YouTube</string>
+    <string name="instagram">Instagram</string>
+    <string name="facebook">Facebook</string>
+    <string name="telegram">Telegram</string>
+    <string name="github">GitHub</string>
+    <string name="created_by">निर्माता मકवાણા दिव्यांशु</string>
+    <string name="no_apps">कोई ऐप नहीं मिला</string>
+    <string name="loading">कैटलॉग लोड हो रहा है…</string>
+    <string name="offline">कैटलॉग उपलब्ध नहीं। इंटरनेट जाँचें।</string>
+<string name="discover_apps">ऐप खोजें</string><string name="search_hint">ऐप, पैकेज या स्रोत खोजें…</string><string name="back">वापस</string><string name="download_apk">APK डाउनलोड करें</string><string name="install_apk">APK इंस्टॉल करें</string><string name="review_storage_note">Supabase कॉन्फ़िगर होने पर समीक्षाएँ सहेजी जाती हैं।</string><string name="your_name">आपका नाम</string><string name="your_review">आपकी समीक्षा</string><string name="add_github_release">GitHub रिलीज़ जोड़ें</string><string name="paste_release_url">GitHub रिलीज़ URL पेस्ट करें।</string><string name="glass_theme">ग्लास HUD थीम</string><string name="download_location">डाउनलोड स्थान</string><string name="install_permission">इंस्टॉल अनुमति</string><string name="allowed">अनुमति है</string><string name="not_allowed">अनुमति नहीं है</string><string name="open_permission_settings">अनुमति सेटिंग खोलें</string><string name="cache_cleared">कैश साफ़ हुआ</string><string name="cache_failed">कैश साफ़ नहीं हो सका</string><string name="about_this_app">इस ऐप के बारे में</string><string name="internet">इंटरनेट</string><string name="reading">रीडिंग</string><string name="pause">रोकें</string><string name="resume">फिर शुरू करें</string><string name="cancel_download">रद्द करें</string><string name="download_paused">डाउनलोड रोका गया</string><string name="download_cancelled">डाउनलोड रद्द हुआ</string><string name="download_complete">डाउनलोड पूरा हुआ</string><string name="download_failed">डाउनलोड विफल हुआ</string><string name="submitting_review">समीक्षा भेजी जा रही है…</string><string name="review_submitted">समीक्षा भेज दी गई</string><string name="review_failed">समीक्षा भेजने में विफल</string><string name="discover_tagline">F-Droid और GitHub Releases के ओपन-सोर्स Android ऐप एक ही कैटलॉग में खोजें।</string><string name="open_copy_link">खोलें / लिंक कॉपी करें</string><string name="source_disclaimer">ओपन-सोर्स कैटलॉग स्रोत: F-Droid और GitHub. ऐप उपलब्धता और रिलीज़ शर्तें प्रकाशकों द्वारा तय होती हैं।</string><string name="install_failed">इंस्टॉल विफल हुआ</string><string name="reviews_unavailable">समीक्षाएँ उपलब्ध नहीं हैं</string><string name="eta_label">शेष समय</string><string name="speed_label">गति</string><string name="size_label">आकार</string></resources>

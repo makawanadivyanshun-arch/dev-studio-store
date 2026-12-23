@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">દેવ સ્ટુડિયો સ્ટોર</string>
+    <string name="splash_tagline">એપ્સ શોધો. સીધી ડાઉનલોડ કરો.</string>
+    <string name="home">હોમ</string>
+    <string name="settings">સેટિંગ્સ</string>
+    <string name="about">વિશે</string>
+    <string name="search">એપ્સ શોધો</string>
+    <string name="all">બધા</string>
+    <string name="tools">ટૂલ્સ</string>
+    <string name="games">ગેમ્સ</string>
+    <string name="productivity">ઉત્પાદકતા</string>
+    <string name="add_app">GitHub રિલીઝ ઉમેરો</string>
+    <string name="cancel">રદ કરો</string>
+    <string name="add">ઉમેરો</string>
+    <string name="refresh">ફરીથી લોડ કરો</string>
+    <string name="language">ભાષા</string>
+    <string name="theme">ગ્લાસ તીવ્રતા</string>
+    <string name="downloads">ડાઉનલોડ્સ</string>
+    <string name="views">વ્યૂઝ</string>
+    <string name="rating">રેટિંગ</string>
+    <string name="download">APK ડાઉનલોડ</string>
+    <string name="install">ઇન્સ્ટોલ</string>
+    <string name="reviews">સમીક્ષાઓ</string>
+    <string name="submit_review">સમીક્ષા મોકલો</string>
+    <string name="author">તમારું નામ</string>
+    <string name="comment">તમારી સમીક્ષા</string>
+    <string name="version">આવૃત્તિ</string>
+    <string name="source">સ્રોત</string>
+    <string name="clear_cache">કેશ સાફ કરો</string>
+    <string name="download_path">ડાઉનલોડ સ્થાન</string>
+    <string name="permission">અજ્ઞાત એપ ઇન્સ્ટોલ કરવાની પરવાનગી</string>
+    <string name="allow_install">પરવાનગી સેટિંગ્સ ખોલો</string>
+    <string name="website">વેબસાઇટ</string>
+    <string name="youtube">યૂટ્યુબ</string>
+    <string name="instagram">ઇન્સ્ટાગ્રામ</string>
+    <string name="facebook">ફેસબુક</string>
+    <string name="telegram">ટેલિગ્રામ</string>
+    <string name="github">ગિટહબ</string>
+    <string name="created_by">નિર્માતા મકવાણા દિવ્યાંશુ</string>
+    <string name="no_apps">કોઈ એપ મળી નથી</string>
+    <string name="loading">કેટલોગ લોડ થાય છે…</string>
+    <string name="offline">કેટલોગ ઉપલબ્ધ નથી. ઇન્ટરનેટ તપાસો.</string>
+<string name="discover_apps">એપ્સ શોધો</string><string name="search_hint">એપ્સ, પેકેજ અથવા સ્રોત શોધો…</string><string name="back">પાછળ</string><string name="download_apk">APK ડાઉનલોડ કરો</string><string name="install_apk">APK ઇન્સ્ટોલ કરો</string><string name="review_storage_note">Supabase સેટ હોય ત્યારે સમીક્ષાઓ સાચવાય છે.</string><string name="your_name">તમારું નામ</string><string name="your_review">તમારી સમીક્ષા</string><string name="add_github_release">GitHub રિલીઝ ઉમેરો</string><string name="paste_release_url">GitHub રિલીઝ URL પેસ્ટ કરો.</string><string name="glass_theme">ગ્લાસ HUD થીમ</string><string name="download_location">ડાઉનલોડ સ્થાન</string><string name="install_permission">ઇન્સ્ટોલ પરવાનગી</string><string name="allowed">મંજૂર</string><string name="not_allowed">મંજૂર નથી</string><string name="open_permission_settings">પરવાનગી સેટિંગ્સ ખોલો</string><string name="cache_cleared">કેશ સાફ થયો</string><string name="cache_failed">કેશ સાફ થઈ શક્યો નથી</string><string name="about_this_app">આ એપ વિશે</string><string name="internet">ઇન્ટરનેટ</string><string name="reading">વાંચન</string><string name="pause">થોભાવો</string><string name="resume">ફરી શરૂ કરો</string><string name="cancel_download">રદ કરો</string><string name="download_paused">ડાઉનલોડ થોભાવ્યું</string><string name="download_cancelled">ડાઉનલોડ રદ થયું</string><string name="download_complete">ડાઉનલોડ પૂર્ણ થયું</string><string name="download_failed">ડાઉનલોડ નિષ્ફળ થયું</string><string name="submitting_review">સમીક્ષા મોકલાઈ રહી છે…</string><string name="review_submitted">સમીક્ષા મોકલાઈ</string><string name="review_failed">સમીક્ષા મોકલવામાં નિષ્ફળ</string><string name="discover_tagline">F-Droid અને GitHub Releases માંથી ઓપન-સોર્સ Android એપ્સ એક જ કેટલોગમાં શોધો.</string><string name="open_copy_link">ખોલો / લિંક નકલ કરો</string><string name="source_disclaimer">ઓપન-સોર્સ કેટલોગ સ્રોત: F-Droid અને GitHub. એપની ઉપલબ્ધતા અને રિલીઝની શરતો પ્રકાશકો દ્વારા નક્કી થાય છે.</string><string name="install_failed">ઇન્સ્ટોલ નિષ્ફળ થયું</string><string name="reviews_unavailable">સમીક્ષાઓ ઉપલબ્ધ નથી</string><string name="eta_label">બાકી સમય</string><string name="speed_label">ઝડપ</string><string name="size_label">કદ</string></resources>
